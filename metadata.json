@@ -1,0 +1,6 @@
+{
+  "name": "Simple Bonjour",
+  "description": "Un site ultra-minimaliste affichant uniquement le mot 'bonjour'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
